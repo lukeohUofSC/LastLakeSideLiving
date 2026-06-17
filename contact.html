@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- 
+    Author: Luke Henderson
+    Course: ITEC 362
+    Assignment: Website Project
+    Page: ContactUs
+  -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lakeside Living - Contact Us</title>
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <div class="logo">
+      <img src="Photos/Logo.jpg" alt="Lakeside Living Logo" class="header-logo">
+      <span class="logo-text">Lakeside Living</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="gear.html">Gear</a></li>
+      <li><a href="designideas.html">Design Ideas</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-image" style="background-image: url('Photos/ContactUsHero.jpg');"></div>
+  <div class="hero-text">
+    <h1>Contact Us</h1>
+  </div>
+</section>
+
+<main>
+
+  <!-- INTRO -->
+  <section class="contact-intro">
+    <p>
+      If you have questions about lake activities, gear recommendations, or lake house design ideas, 
+      we’d love to hear from you. Use the form below to reach out and we’ll get back to you as soon as possible.
+    </p>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="contact-form">
+    <form>
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Insert name here…">
+
+      <label for="email">Email Address</label>
+      <input id="email" type="email" placeholder="Insert email here…">
+
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Insert message here…"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- QUOTE GENERATOR -->
+  <section class="quote-section">
+    <div id="quote-box" class="quote-box">
+      <h2>Daily Inspiration</h2>
+      <p id="quote-text" class="quote-text">Click the button to get a quote!</p>
+      <button onclick="generateQuote()" class="quote-btn">New Quote</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-left">
+      <img src="Photos/Logo.jpg" alt="Lakeside Living Logo" class="footer-logo">
+      <p>© 2026 Lakeside Living</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="activities.html">Activities</a>
+      <a href="gear.html">Gear</a>
+      <a href="designideas.html">Design Ideas</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+// Name: Luke Henderson
+// Date: June 11, 2026
+// Assignment: JSProject_Henderson
+
+function generateQuote() {
+    const quotes = [
+        "Success is not final; failure is not fatal.",
+        "Do something today that your future self will thank you for.",
+        "Dream big. Start small. Act now.",
+        "Every moment is a fresh beginning.",
+        "Believe you can and you're halfway there."
+    ];
+
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    document.getElementById("quote-text").textContent = quotes[randomIndex];
+}
+</script>
+
+</body>
+</html>

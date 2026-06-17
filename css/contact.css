@@ -1,0 +1,196 @@
+/* -----------------------------------
+   HERO SECTION
+----------------------------------- */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 40px;
+  left: 60px;
+  color: white;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+/* -----------------------------------
+   INTRO PARAGRAPH
+----------------------------------- */
+
+.contact-intro {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* -----------------------------------
+   CONTACT FORM
+----------------------------------- */
+
+.contact-form {
+  padding: 0 20px 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-form form {
+  max-width: 600px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form label {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+}
+
+.contact-form textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 160px;
+  padding: 14px;
+  background-color: black;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #333;
+}
+
+/* -----------------------------------
+   QUOTE GENERATOR
+----------------------------------- */
+
+.quote-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.quote-box {
+  background: #f0f8ff;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.quote-text {
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.quote-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.quote-btn:hover {
+  background: #333;
+}
+
+/* -----------------------------------
+   RESPONSIVE DESIGN
+----------------------------------- */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .contact-intro {
+    font-size: 18px;
+  }
+}
+
+/* Phones */
+@media (max-width: 768px) {
+  .hero {
+    height: 300px;
+  }
+
+  .hero-text {
+    bottom: 20px;
+    left: 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .contact-intro {
+    padding: 40px 20px;
+    font-size: 16px;
+  }
+
+  .contact-form {
+    padding: 0 20px 40px 20px;
+  }
+
+  .quote-box {
+    width: 100%;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .hero {
+    height: 240px;
+  }
+
+  .hero-text h1 {
+    font-size: 26px;
+  }
+
+  .contact-intro {
+    padding: 30px 15px;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}
+

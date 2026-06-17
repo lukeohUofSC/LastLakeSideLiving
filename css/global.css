@@ -1,0 +1,245 @@
+/* ------------------------------
+   GLOBAL RESET & BASE STYLES
+------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* ------------------------------
+   NAVBAR
+------------------------------ */
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+  gap: 10px;
+}
+
+.header-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Desktop nav */
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+  padding: 6px 10px;
+}
+
+.navbar a.active,
+.navbar a:hover {
+  color: #0077cc;
+}
+
+/* ------------------------------
+   HERO
+------------------------------ */
+.hero {
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.45);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-overlay h1 {
+  font-size: 2.5rem;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+footer {
+  background: #f5f5f5;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.footer-links a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* ------------------------------
+   RESPONSIVE IMAGES
+------------------------------ */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ------------------------------
+   MOBILE NAV (HAMBURGER)
+------------------------------ */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background: #333;
+}
+
+/* Hide menu on mobile by default */
+.navbar ul.mobile-hidden {
+  display: none;
+}
+
+/* ------------------------------
+   MEDIA QUERIES
+------------------------------ */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .hero-overlay h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+
+  /* Convert nav to hamburger */
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    background: #fff;
+    width: 100%;
+    padding: 15px 0;
+    border-top: 1px solid #ddd;
+  }
+
+  .navbar ul li {
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    height: 45vh;
+  }
+
+  .hero-overlay h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1rem;
+  }
+}
+/* HEADER + NAV COLORS */
+header {
+  background-color: #4A7C59;
+  color: white;
+}
+
+.navbar {
+  background-color: #4A7C59;
+}
+
+.navbar a {
+  color: white;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: white;
+}
+
+/* FOOTER COLORS */
+footer {
+  background-color: #4A7C59;
+  color: white;
+}
+
+.logo {
+  color: white;
+}
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
